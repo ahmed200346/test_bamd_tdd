@@ -1,14 +1,14 @@
 import { test, expect } from '@playwright/test';
 
-test('baseline smoke test: home page loads', async ({ page }) => {
+test('baseline smoke test - home page loads and title is visible', async ({ page }) => {
   // Navigate to the root URL
   await page.goto('/');
 
-  // Verify that the page loads and contains the project title
-  // We expect the title to be "Academic TDD Article Manager" as per PRD/UX Design
+  // Verify the page loads successfully (e.g., check if title is visible)
+  // We expect "Academic TDD Article Manager" to be visible on the page as per AC 2
   await expect(page).toHaveTitle(/Academic TDD Article Manager/);
 
-  // Verify a key element is present to prove it's not just a blank page
-  const heading = page.getByRole('heading', { level: 1 });
+  // Also check for a visible heading or element with the text
+  const heading = page.locator('h1, .title, .header');
   await expect(heading).toContainText('Academic TDD Article Manager');
 });

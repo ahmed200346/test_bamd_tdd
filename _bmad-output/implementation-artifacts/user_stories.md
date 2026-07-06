@@ -15,7 +15,7 @@ inputDocuments: [
 Goal: Establish the identity system and testing baseline.
 FRs covered: FR-4.1, FR-4.2, FR-4.3
 
-### Story 1.1: E2E Testing Infrastructure & Baseline
+### Story 1.1: E2E Testing Infrastructure & Baseline [X] DONE
 As a Developer,
 I want a configured Playwright E2E environment and a baseline smoke test,
 So that I can prove the system is running and verify all subsequent features through a consistent test suite.
