@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/user/Desktop/TDD/test_bamd_tdd/src/app/page.tsx"],"sourcesContent":["export default function HomePage() {\n  return (\n    <main>\n      <h1>Academic TDD Article Manager</h1>\n    </main>\n  );\n}\n"],"names":["HomePage"],"mappings":";;;;;;AAAe,SAASA;IACtB,qBACE,iRAAC;kBACC,cAAA,iRAAC;sBAAG;;;;;;;;;;;AAGV"}}]
+}

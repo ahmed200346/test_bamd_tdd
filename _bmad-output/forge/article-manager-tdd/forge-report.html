@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rapport de Forge : Article Manager TDD</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 40px 20px; background-color: #f9f9fb; }
+        .card { background: white; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); padding: 30px; margin-bottom: 30px; border: 1px solid #eee; }
+        h1 { color: #1a1a1a; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        h2 { color: #2c3e50; margin-top: 30px; }
+        .seal { text-align: center; margin: 40px 0; }
+        .seal-svg { width: 150px; height: 150px; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2)); }
+        .status-hardened { fill: #27ae60; color: #27ae60; font-weight: bold; }
+        .decision-list { list-style: none; padding: 0; }
+        .decision-list li { background: #f1f3f5; margin: 8px 0; padding: 12px 15px; border-radius: 6px; border-left: 4px solid #27ae60; }
+        .persona-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 20px; }
+        .persona-card { background: #fff; border: 1px solid #ddd; padding: 10px; border-radius: 8px; font-size: 0.9em; text-align: center; }
+        .persona-name { font-weight: bold; display: block; color: #444; }
+        .persona-role { font-style: italic; color: #777; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Rapport de Forge : Gestionnaire d'Articles TDD</h1>
+
+        <div class="seal">
+            <svg class="seal-svg" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="45" fill="none" stroke="#27ae60" stroke-width="5" stroke-dasharray="10 2" />
+                <circle cx="50" cy="50" r="38" fill="#27ae60" />
+                <text x="50" y="55" text-anchor="middle" fill="white" font-size="12" font-weight="bold" class="status-hardened">HARDENED</text>
+            </svg>
+            <p><strong>Résultat : IDÉE SOLIDIFIÉE</strong></p>
+        </div>
+
+        <h2>Résumé de l'issue</h2>
+        <p>Le concept a évolué d'un CRUD basique vers un prototype de "Mini-Shop de Contenu". L'objectif principal est déplacé de la simple fonctionnalité vers la <strong>démonstration rigoureuse du cycle TDD</strong>. Le périmètre a été calibré pour être techniquement stimulant sans devenir un gouffre de développement.</p>
+
+        <h2>Décisions Verrouillées</h2>
+        <ul class="decision-list">
+            <li><strong>Méthodologie</strong> : Application stricte du cycle Red-Green-Refactor piloté par un fichier <code>user_stories.md</code> avec dépendances séquentielles.</li>
+            <li><strong>Stratégie de Test</strong> : Un test End-to-End (E2E) par User Story pour valider le passage au vert.</li>
+            <li><strong>Stack</strong> : Next.js App Router + SQLite (In-memory pour les tests).</li>
+            <li><strong>Périmètre Fonctionnel</strong> : CRUD Articles, Statuts (Brouillon/Publié), Pagination (15 art/page), Recherche/Filtrage dynamique.</li>
+            <li><strong>Gestion des Accès</strong> : Rôle Admin (Gestion/Validation) vs Visiteur (Lecture/Achat).</li>
+            <li><strong>Flux d'Achat</strong> : Processus simplifié : Formulaire Nom/Email $\rightarrow$ Demande de commande $\rightarrow$ Confirmation Admin (sans paiement réel).</li>
+        </ul>
+
+        <h2>Le Panel de Pression</h2>
+        <p>L'idée a été challengée et affinée par les perspectives suivantes :</p>
+        <div class="persona-grid">
+            <div class="persona-card"><span class="persona-name">Architecte TDD</span><span class="persona-role">Rigueur du cycle & Isolation</span></div>
+            <div class="persona-card"><span class="persona-name">Membre du Jury</span><span class="persona-role">Scepticisme Académique</span></div>
+            <div class="persona-card"><span class="persona-name">Product Manager</span><span class="persona-role">Périmètre & Valeur</span></div>
+            <div class="persona-card"><span class="persona-name">Process Architect</span><span class="persona-role">Flux de travail & Dépendances</span></div>
+            <div class="persona-card"><span class="persona-name">Analyste Sécurité</span><span class="persona-role">Accès & Authentification</span></div>
+            <div class="persona-card"><span class="persona-name">Expert Performance</span><span class="persona-role">UX & Pagination</span></div>
+        </div>
+    </div>
+</body>
+</html>
